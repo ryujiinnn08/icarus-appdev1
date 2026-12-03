@@ -21,3 +21,7 @@ The user sets a destination through a screen-reader-friendly app or by voice, an
 As they get closer, the bracelet gives gentle vibrations that grow faster with each step, then a long, strong buzz when they have arrived, so their ears stay free to hear traffic and their surroundings.
 
 Saved places, adjustable vibration strength and a low-battery alert make it simple to use every day, with directional cues and obstacle detection planned for later versions.
+
+# BuhaySibuyas: An IoT-Based Monitoring and Alert System for Heat Exposure, Poor Ventilation and Rough Handling in Onion Delivery
+
+Proposal: Onions are at risk of spoilage and physical damage during delivery because of heat exposure, poor ventilation and rough handling, which often go unnoticed until the cargo arrives. This study proposes SibuyaSense, an IoT device that uses temperature, humidity and motion sensors to monitor conditions inside the delivery vehicle, with humidity serving as an indicator of poor ventilation. The system will send real-time alerts through a mobile or web application so drivers can adjust ventilation or handle the cargo more carefully. It will also record trip data and GPS locations to identify when and where risky conditions occur, with the aim of helping reduce delivery losses. 

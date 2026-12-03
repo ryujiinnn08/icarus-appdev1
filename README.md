@@ -37,9 +37,9 @@ Team Icarus
 | [Alfred Su] | AI and data |
 | [Angellana Crisologo] | Field research & UI/UX Design|
 
-# NEARBAND - FRANCIS RUZGAL
+# NEARBAND - FRANCIS RUZGAL (Changed sentences a little bit)
 
-NearBand is an IoT bracelet that helps blind and visually impaired people know when they are close to where they want to go: Feel the way, arrive with confidence.
+NearBand is an IoT bracelet that helps blind and visually impaired people know when they are close to where they want to go: Feel the way, arrive safely and with confidence.
 
 The user sets a destination through a screen-reader-friendly app or by voice, and the bracelet tracks their progress using the phone's GPS over Bluetooth.
 

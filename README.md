@@ -53,3 +53,10 @@ BuhaySibuyas is an IoT-Based Monitoring and Alert System for Heat Exposure, Poor
 
 Proposal: Onions are at risk of spoilage and physical damage during delivery because of heat exposure, poor ventilation and rough handling, which often go unnoticed until the cargo arrives. This study proposes SibuyaSense, an IoT device that uses temperature, humidity and motion sensors to monitor conditions inside the delivery vehicle, with humidity serving as an indicator of poor ventilation. The system will send real-time alerts through a mobile or web application so drivers can adjust ventilation or handle the cargo more carefully. It will also record trip data and GPS locations to identify when and where risky conditions occur, with the aim of helping reduce delivery losses. 
 
+# Bantay Sibuyas: Main Features
+
+1. Temperature and Humidity Monitoring: Tracks conditions inside the cargo area in real time, with humidity indicating possible poor ventilation.
+2. Rough Handling Detection: Uses a motion sensor to record drops, strong impacts and heavy vibration.
+Instant Alerts: Warns the driver through the app or a buzzer when readings exceed safe limits.
+3. GPS Tracking: Shows the vehicle's location and marks where risky conditions happened.
+Trip History and Reports: Saves each delivery's readings and alerts so owners and traders can review them and improve future trips.

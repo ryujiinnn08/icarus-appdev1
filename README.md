@@ -33,4 +33,32 @@ Team Icarus
 | Member | Role |
 | [Francis Ruzgal] | Development |
 | [Alfred Su] | AI and data |
+<<<<<<< HEAD
 | [Angellana Crisologo] | Field research & UI/UX Design|
+=======
+| [Angellana Crisologo] | Field research & UI/UX Design|
+
+# NEARBAND - FRANCIS RUZGAL (Changed sentences a little bit)
+
+NearBand is an IoT bracelet that helps blind and visually impaired people know when they are close to where they want to go: Feel the way, arrive safely and with confidence.
+
+The user sets a destination through a screen-reader-friendly app or by voice, and the bracelet tracks their progress using the phone's GPS over Bluetooth.
+
+As they get closer, the bracelet gives gentle vibrations that grow faster with each step, then a long, strong buzz when they have arrived, so their ears stay free to hear traffic and their surroundings.
+
+Saved places, adjustable vibration strength and a low-battery alert make it simple to use every day, with directional cues and obstacle detection planned for later versions.
+
+# BuhaySibuyas - ALFRED SU
+
+BuhaySibuyas is an IoT-Based Monitoring and Alert System for Heat Exposure, Poor Ventilation and Rough Handling in Onion Delivery
+
+Proposal: Onions are at risk of spoilage and physical damage during delivery because of heat exposure, poor ventilation and rough handling, which often go unnoticed until the cargo arrives. This study proposes SibuyaSense, an IoT device that uses temperature, humidity and motion sensors to monitor conditions inside the delivery vehicle, with humidity serving as an indicator of poor ventilation. The system will send real-time alerts through a mobile or web application so drivers can adjust ventilation or handle the cargo more carefully. It will also record trip data and GPS locations to identify when and where risky conditions occur, with the aim of helping reduce delivery losses. 
+
+# Bantay Sibuyas: Main Features
+
+1. Temperature and Humidity Monitoring: Tracks conditions inside the cargo area in real time, with humidity indicating possible poor ventilation.
+2. Rough Handling Detection: Uses a motion sensor to record drops, strong impacts and heavy vibration.
+Instant Alerts: Warns the driver through the app or a buzzer when readings exceed safe limits.
+3. GPS Tracking: Shows the vehicle's location and marks where risky conditions happened.
+Trip History and Reports: Saves each delivery's readings and alerts so owners and traders can review them and improve future trips.
+>>>>>>> 4b6ad0f370faa93fc14077176f43b63739835245

@@ -76,12 +76,44 @@ function runHanda() {
   console.log("Q3 Verified pesos at risk by type:", pesoByType);
 }
 
+// ===== Proposal 3: Plant Care =====
+function runPlantCare() {
+  // Plant Care: sample plants for a watering reminder app (made-up data for practice)
+  const plants = [
+    { name: "Monstera", room: "Living Room", daysSinceWater: 5, every: 7 },
+    { name: "Snake Plant", room: "Bedroom", daysSinceWater: 3, every: 14 },
+    { name: "Fern", room: "Bathroom", daysSinceWater: 2, every: 3 },
+    { name: "Cactus", room: "Office", daysSinceWater: 10, every: 21 },
+    { name: "Pothos", room: "Living Room", daysSinceWater: 6, every: 7 },
+    { name: "Peace Lily", room: "Bedroom", daysSinceWater: 4, every: 5 },
+  ];
+
+  // Q1 (map): When does each plant need water?
+  const schedule = plants.map((p) => `${p.name}: water in ${p.every - p.daysSinceWater} days`);
+  console.log("Q1 When does each plant need water?");
+  schedule.forEach((line) => console.log(line));
+
+  // Q2 (filter + map): Which plants need water today or tomorrow?
+  const needsWaterSoon = plants
+    .filter((p) => p.every - p.daysSinceWater <= 1)
+    .map((p) => p.name);
+  console.log("Q2 Plants that need water today or tomorrow:", needsWaterSoon);
+
+  // Q3 (reduce): How many plants are in each room?
+  const plantsPerRoom = plants.reduce((counts, p) => {
+    counts[p.room] = (counts[p.room] ?? 0) + 1;
+    return counts;
+  }, {});
+  console.log("Q3 Plants per room:", plantsPerRoom);
+}
+
 // ===== Menu =====
 const readline = require("readline");
 
 const proposals = [
   { name: "BuhaySibuyas", run: runBuhaySibuyas },
   { name: "HANDA", run: runHanda },
+  { name: "Plant Care", run: runPlantCare },
 ];
 
 function runProposal(choice) {
